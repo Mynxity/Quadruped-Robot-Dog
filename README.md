@@ -7,6 +7,7 @@
 ---
 ### Assembly 1 Drawing 1
 ![Assembly 1 Drawing 1](Assembly%201%20Drawing%201.png)
+- LINK TO ONSHAPE DOCUMENT: https://cad.onshape.com/documents/b41a6b7f2a8fa24afa539880/w/0d5147f4f32e2f7dc9f17cd7/e/ce10e82af95db3e1977993c0
 
 ### BOM:
  - 12x [MG996R Servos]
